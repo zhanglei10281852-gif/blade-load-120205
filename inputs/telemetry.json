@@ -55,6 +55,24 @@
       }
     },
     {
+      "receivedAt": 81,
+      "device": "SG1",
+      "type": "proof",
+      "payload": {
+        "fit": "e5",
+        "from": 76,
+        "to": 81,
+        "referenceKN": [
+          9,
+          10
+        ],
+        "microstrain": [
+          89,
+          94
+        ]
+      }
+    },
+    {
       "receivedAt": 83,
       "device": "east",
       "type": "run",

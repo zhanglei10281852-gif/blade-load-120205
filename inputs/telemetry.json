@@ -1,0 +1,180 @@
+{
+  "events": [
+    {
+      "receivedAt": 45,
+      "device": "east",
+      "type": "mount",
+      "payload": {
+        "part": "CUT7",
+        "orientation": "up",
+        "clamp": "R3",
+        "sensor": "SG1",
+        "fit": "e4"
+      }
+    },
+    {
+      "receivedAt": 49,
+      "device": "west",
+      "type": "mount",
+      "payload": {
+        "part": "CUT8",
+        "orientation": "up",
+        "clamp": "M2",
+        "sensor": "SG3",
+        "fit": "w2"
+      }
+    },
+    {
+      "receivedAt": 52,
+      "device": "SG1",
+      "type": "strain",
+      "payload": {
+        "fit": "e4",
+        "from": 49,
+        "to": 52,
+        "microstrain": [
+          96,
+          102
+        ],
+        "cycles": [
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "receivedAt": 75,
+      "device": "east",
+      "type": "mount",
+      "payload": {
+        "part": "CUT7",
+        "orientation": "side",
+        "clamp": "R9",
+        "sensor": "SG1",
+        "fit": "e5"
+      }
+    },
+    {
+      "receivedAt": 83,
+      "device": "east",
+      "type": "run",
+      "payload": {
+        "fit": "e5",
+        "cycle": "T6",
+        "phase": "started"
+      }
+    },
+    {
+      "receivedAt": 87,
+      "device": "west",
+      "type": "run",
+      "payload": {
+        "fit": "w2",
+        "cycle": "T7",
+        "phase": "started"
+      }
+    },
+    {
+      "receivedAt": 89,
+      "device": "SG1",
+      "type": "strain",
+      "payload": {
+        "fit": "e5",
+        "from": 83,
+        "to": 88,
+        "microstrain": [
+          165,
+          180
+        ],
+        "saturated": true,
+        "cycles": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "receivedAt": 91,
+      "device": "wind",
+      "type": "range",
+      "payload": {
+        "at": 91,
+        "eastKN": [
+          9,
+          14
+        ],
+        "westKN": [
+          2,
+          4
+        ]
+      }
+    },
+    {
+      "receivedAt": 95,
+      "device": "east",
+      "type": "clamp",
+      "payload": {
+        "fit": "e5",
+        "movementMm": [
+          3,
+          5
+        ]
+      }
+    },
+    {
+      "receivedAt": 98,
+      "device": "gateway",
+      "type": "disconnect",
+      "payload": {
+        "bay": "east"
+      }
+    },
+    {
+      "receivedAt": 104,
+      "device": "SG3",
+      "type": "strain",
+      "payload": {
+        "fit": "w2",
+        "from": 97,
+        "to": 103,
+        "microstrain": [
+          153,
+          171
+        ],
+        "cycles": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "receivedAt": 124,
+      "device": "east",
+      "type": "channel",
+      "payload": {
+        "fit": "e5",
+        "sensor": "SG3",
+        "availableFrom": 120,
+        "oldSensor": "SG1"
+      }
+    },
+    {
+      "receivedAt": 131,
+      "device": "SG1",
+      "type": "strain",
+      "payload": {
+        "fit": "e4",
+        "from": 50,
+        "to": 52,
+        "microstrain": [
+          96,
+          102
+        ],
+        "cycles": [
+          4,
+          5
+        ]
+      }
+    }
+  ]
+}

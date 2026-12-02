@@ -1,0 +1,160 @@
+{
+  "parts": {
+    "CUT7": {
+      "zone": "root",
+      "orientation": [
+        "up",
+        "side"
+      ],
+      "fatigueBudget": 120
+    },
+    "CUT8": {
+      "zone": "mid",
+      "orientation": [
+        "up"
+      ],
+      "fatigueBudget": 80
+    },
+    "CUT9": {
+      "zone": "tip",
+      "orientation": [
+        "up",
+        "side"
+      ],
+      "fatigueBudget": 55
+    }
+  },
+  "rated": {
+    "root": {
+      "up": [
+        16,
+        22
+      ],
+      "side": [
+        8,
+        12
+      ]
+    },
+    "mid": {
+      "up": [
+        12,
+        18
+      ]
+    },
+    "tip": {
+      "up": [
+        4,
+        7
+      ],
+      "side": [
+        3,
+        6
+      ]
+    }
+  },
+  "calibration": {
+    "SG1": {
+      "rangeMicrostrain": [
+        -180,
+        180
+      ],
+      "expiry": 91,
+      "factorKNPerMicrostrain": [
+        0.09,
+        0.11
+      ]
+    },
+    "SG3": {
+      "rangeMicrostrain": [
+        -320,
+        320
+      ],
+      "expiry": 210,
+      "factorKNPerMicrostrain": [
+        0.08,
+        0.09
+      ]
+    },
+    "maxAlignedGapS": 6,
+    "cycleBands": [
+      {
+        "fromKN": 0,
+        "toKN": 9,
+        "cost": 1
+      },
+      {
+        "fromKN": 9,
+        "toKN": 15,
+        "cost": 3
+      },
+      {
+        "fromKN": 15,
+        "toKN": 25,
+        "cost": 6
+      }
+    ]
+  },
+  "bays": {
+    "east": {
+      "neighbors": [
+        "west"
+      ],
+      "shedKN": [
+        0,
+        5
+      ],
+      "calibrationDowntimeS": 34
+    },
+    "west": {
+      "neighbors": [
+        "east"
+      ],
+      "shedKN": [
+        0,
+        3
+      ],
+      "calibrationDowntimeS": 40
+    }
+  },
+  "cycles": {
+    "T6": {
+      "bay": "east",
+      "start": [
+        82,
+        90
+      ],
+      "endBy": 145,
+      "loadKN": [
+        8,
+        10
+      ],
+      "canPause": false
+    },
+    "T7": {
+      "bay": "west",
+      "start": [
+        83,
+        110
+      ],
+      "endBy": 162,
+      "loadKN": [
+        7,
+        9
+      ],
+      "canPause": false
+    },
+    "T9": {
+      "bay": "east",
+      "start": [
+        124,
+        180
+      ],
+      "endBy": 220,
+      "loadKN": [
+        6,
+        9
+      ],
+      "canPause": true
+    }
+  }
+}
